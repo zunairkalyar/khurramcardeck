@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Khurram Car Deck | Pakistan's #1 Car Multimedia, Android Panels & Audio Systems</title>
+  <meta name="description" content="Shop premium Android Panels (QLED, Octa-Core TS18, 7862), 360° 3D Bird-Eye Cameras, Component Speakers, Under-Seat Subwoofers & Steering Controls for all cars in Pakistan. Cash on Delivery nationwide.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Favicon / Icon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff2d46'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z'/></svg>">
+</head>
+<body>
+
+  <!-- 1. Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-content">
+      <div class="announcement-left">
+        <span class="badge-pulse"><span class="pulse-dot"></span> Official Flagship Store</span>
+        <span>🚚 Free Cash on Delivery (COD) across Pakistan on orders over Rs. 5,000</span>
+      </div>
+      <div class="announcement-right">
+        <a href="https://www.tiktok.com/@cardecksolutions" target="_blank" class="tiktok-pill">
+          <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-1.01v8.86c0 1.95-.54 3.97-1.78 5.48-1.5 1.83-3.83 2.82-6.19 2.65-2.58-.16-4.99-1.67-6.24-3.95-1.32-2.39-1.12-5.46.52-7.65 1.5-2.02 4.02-3.13 6.55-2.84v4.08c-1.3-.23-2.7.25-3.52 1.28-.88 1.08-.88 2.68-.02 3.78.85 1.11 2.39 1.59 3.73 1.18 1.13-.34 1.87-1.4 1.87-2.58V.02h-2.25z"/></svg>
+          TikTok: @cardecksolutions (500K+ Views)
+        </a>
+        <a href="tel:+923001234567" style="color: var(--text-muted); font-size: 0.8rem;">📞 0300-1234567</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Main Site Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Brand Logo -->
+      <a href="index.html" class="brand-logo">
+        <div class="logo-symbol">
+          <svg viewBox="0 0 24 24"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+        </div>
+        <div class="logo-text">
+          <h1>Khurram Car Deck</h1>
+          <span>Sound & Multimedia Lab</span>
+        </div>
+      </a>
+
+      <!-- Live Search Bar with Dropdown -->
+      <div class="header-search">
+        <div class="search-input-wrap">
+          <svg class="search-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+          </svg>
+          <input type="text" id="main-search-input" class="search-input" placeholder="Search Android Panels (TS18, 7862), Subwoofers, 360 Cams...">
+        </div>
+        <div id="search-results-dropdown" class="search-results-dropdown"></div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button class="btn-icon" onclick="openComparisonModal()" title="Product Comparison">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+          </svg>
+          <span id="compare-count-badge" class="badge-count">0</span>
+        </button>
+
+        <button class="btn-icon" onclick="showToast('Showing your saved wishlist items!', 'info'); filterCategory('all');" title="Saved Wishlist">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+          </svg>
+          <span id="wishlist-count-badge" class="badge-count">0</span>
+        </button>
+
+        <button class="btn-icon" onclick="openCartDrawer()" title="Shopping Cart">
+          <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+          </svg>
+          <span id="cart-count-badge" class="badge-count">0</span>
+        </button>
+
+        <a href="https://wa.me/923001234567?text=Assalam%20o%20Alaikum%20Khurram%20Car%20Deck!%20I%20need%20expert%20consultation%20for%20my%20car%20multimedia." target="_blank" class="btn-whatsapp-header">
+          <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Direct WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Sub-Navbar Navigation -->
+    <nav class="main-nav">
+      <div class="container">
+        <ul class="nav-links">
+          <li><a href="#catalog-section" class="active" onclick="filterCategory('all', this)">⚡ All Products</a></li>
+          <li><a href="#catalog-section" onclick="filterCategory('android_panels', this)">📱 Android Panels (QLED / Tesla)</a></li>
+          <li><a href="#catalog-section" onclick="filterCategory('cameras', this)">📸 360° Panoramic & AHD Cams</a></li>
+          <li><a href="#catalog-section" onclick="filterCategory('speakers', this)">🔊 Component & Door Speakers</a></li>
+          <li><a href="#catalog-section" onclick="filterCategory('subwoofers', this)">💥 Under-Seat Subwoofers</a></li>
+          <li><a href="#catalog-section" onclick="filterCategory('amplifiers', this)">⚡ Amplifiers & DSP Processors</a></li>
+          <li><a href="#configurator-section" class="nav-pill-highlight">🛠 Sound System Builder (Bundle & Save)</a></li>
+          <li><a href="#tiktok-section">🎬 TikTok Viral Installs</a></li>
+          <li><a href="#reviews-section">⭐ Verified Reviews</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 3. Active Vehicle Fitment Sticky Bar -->
+  <div id="vehicle-fitment-bar" class="vehicle-fitment-bar">
+    <div class="container fitment-bar-content">
+      <div class="fitment-info">
+        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+        </svg>
+        <div>
+          <h4>Guaranteed 100% Plug & Play Fitment Active</h4>
+          <span>Showing compatible Android panels, frames & harnesses for: <strong id="fitment-bar-vehicle-name" style="color: #fff;">Toyota Corolla (2022)</strong></span>
+        </div>
+      </div>
+      <button class="btn-reset-fitment" onclick="resetVehicleFilter()">Change Vehicle ✕</button>
+    </div>
+  </div>
+
+  <!-- 4. Hero Section with Vehicle Selector Widget -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Left Pitch -->
+        <div class="hero-content">
+          <div class="badge-pulse" style="margin-bottom: 16px;">
+            <span class="pulse-dot"></span> Next-Gen Automotive Cockpits
+          </div>
+          <h2>
+            Transform Your Drive With <span class="gradient-text">Khurram Car Deck</span> & <span class="cyan-text">Pure Audio</span>
+          </h2>
+          <p class="hero-desc">
+            Pakistan's leading specialist in Octa-Core QLED Android Panels, 360° 3D Bird-Eye Camera systems, Carbon Component Speakers, and Under-seat Bass. Custom engineered for Toyota, Honda, Suzuki, Kia, Hyundai & more.
+          </p>
+
+          <div class="hero-features">
+            <div class="hero-feat-card">
+              <div class="hero-feat-icon">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+              </div>
+              <div class="hero-feat-info">
+                <h4>Octa-Core TS18 / 7862</h4>
+                <p>Zero-Lag Smooth 60fps</p>
+              </div>
+            </div>
+
+            <div class="hero-feat-card">
+              <div class="hero-feat-icon">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <div class="hero-feat-info">
+                <h4>100% No Wire Cut</h4>
+                <p>Preserves Car Warranty</p>
+              </div>
+            </div>
+
+            <div class="hero-feat-card">
+              <div class="hero-feat-icon">
+                <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+              </div>
+              <div class="hero-feat-info">
+                <h4>Cash On Delivery</h4>
+                <p>All Pakistan Cities</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right: Interactive 3-Step Vehicle Selector Card -->
+        <div class="vehicle-selector-card">
+          <div class="selector-header">
+            <span class="tag">⚡ Instant Fitment Finder</span>
+            <h3>Select Your Vehicle</h3>
+            <p style="font-size: 0.84rem; color: var(--text-muted);">Find 100% guaranteed compatible Android panels & sound upgrades.</p>
+          </div>
+
+          <div class="selector-form">
+            <div class="form-group">
+              <label for="select-make">
+                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                1. Select Make
+              </label>
+              <select id="select-make" class="custom-select">
+                <option value="">Loading Makes...</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="select-model">
+                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0"/></svg>
+                2. Select Car Model
+              </label>
+              <select id="select-model" class="custom-select" disabled>
+                <option value="">Select Model</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="select-year">
+                <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                3. Select Manufacturing Year
+              </label>
+              <select id="select-year" class="custom-select" disabled>
+                <option value="">Select Year</option>
+              </select>
+            </div>
+
+            <button id="btn-check-fitment" class="btn-primary">
+              <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+              Find Compatible Upgrades
+            </button>
+
+            <div class="guarantee-note">
+              <svg fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+              <span>100% Direct Grip Fitting • Zero Wire Splice • 1 Year Warranty</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. TikTok Viral Installs Showcase Hub -->
+  <section id="tiktok-section" class="section-tiktok">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-badge">🎬 Viral Installations</span>
+        <h2>As Seen On TikTok: @cardecksolutions</h2>
+        <p>Watch real vehicle audio setups, 360° bird-eye camera calibrations, and Android panel transformations across Pakistan.</p>
+      </div>
+
+      <div id="tiktok-reels-grid" class="tiktok-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. "Build Your Sound System" Configurator Studio -->
+  <section id="configurator-section" class="section-configurator">
+    <div class="container">
+      <div class="configurator-wrap">
+        <div class="config-header">
+          <div class="config-header-left">
+            <div class="badge-pulse" style="margin-bottom: 8px;">
+              <span class="pulse-dot"></span> Interactive Audio Studio
+            </div>
+            <h3>🛠 Build Your Custom Car Sound System</h3>
+            <p>Customize your Head Unit, Door Speakers, Subwoofer & Fascia Kit. Save up to 15% on Complete Bundle!</p>
+          </div>
+
+          <div class="sound-visualizer" title="Live Dynamic Audio Tuning">
+            <div class="vis-bar"></div>
+            <div class="vis-bar"></div>
+            <div class="vis-bar"></div>
+            <div class="vis-bar"></div>
+            <div class="vis-bar"></div>
+            <div class="vis-bar"></div>
+          </div>
+        </div>
+
+        <!-- Package Preset Tabs -->
+        <div class="preset-packages-tabs">
+          <button id="pkg-btn-stage1" class="preset-pkg-btn" onclick="selectPresetPackage('stage1')">
+            <div class="pkg-title">
+              <span>Stage 1: Daily Commuter</span>
+              <span class="pkg-discount">8% OFF</span>
+            </div>
+            <div class="pkg-cars">Ideal for: Alto, Cultus, City, Wagon R</div>
+          </button>
+
+          <button id="pkg-btn-stage2" class="preset-pkg-btn active" onclick="selectPresetPackage('stage2')">
+            <div class="pkg-title">
+              <span>Stage 2: Apex Club Audio 🔥</span>
+              <span class="pkg-discount">12% OFF</span>
+            </div>
+            <div class="pkg-cars">Ideal for: Corolla, Civic, Yaris, Sportage</div>
+          </button>
+
+          <button id="pkg-btn-stage3" class="preset-pkg-btn" onclick="selectPresetPackage('stage3')">
+            <div class="pkg-title">
+              <span>Stage 3: Dominator 360 Cinema</span>
+              <span class="pkg-discount">15% OFF</span>
+            </div>
+            <div class="pkg-cars">Ideal for: Fortuner, Revo, Prado, Civic RS, Haval</div>
+          </button>
+        </div>
+
+        <!-- Configurator Interactive Steps -->
+        <div class="config-steps-grid">
+          <div class="config-options-col">
+            <!-- Step 1: Head Unit Selection -->
+            <div class="config-category-block">
+              <div class="config-cat-title">
+                <span>Step 1: Choose Android Head Unit</span>
+                <span>Select 1</span>
+              </div>
+              <div class="config-items-choice">
+                <div class="config-choice-card config-choice-panel" data-id="kd-panel-ts18-4-64" onclick="updateConfigItem('panel', 'kd-panel-ts18-4-64')">
+                  <img src="assets/images/android_panel_qled.jpg" alt="TS18">
+                  <div class="config-choice-info">
+                    <h5>Apex TS18 2K QLED (4/64GB)</h5>
+                    <p>Rs. 34,500</p>
+                  </div>
+                </div>
+
+                <div class="config-choice-card config-choice-panel" data-id="kd-panel-7862-8-128" onclick="updateConfigItem('panel', 'kd-panel-7862-8-128')">
+                  <img src="assets/images/android_panel_qled.jpg" alt="7862">
+                  <div class="config-choice-info">
+                    <h5>Dominator 7862 (8/128GB)</h5>
+                    <p>Rs. 49,500</p>
+                  </div>
+                </div>
+
+                <div class="config-choice-card config-choice-panel" data-id="kd-panel-pro-2-32" onclick="updateConfigItem('panel', 'kd-panel-pro-2-32')">
+                  <img src="assets/images/android_panel_qled.jpg" alt="2/32">
+                  <div class="config-choice-info">
+                    <h5>Pro Series IPS (2/32GB)</h5>
+                    <p>Rs. 18,500</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Speakers Selection -->
+            <div class="config-category-block">
+              <div class="config-cat-title">
+                <span>Step 2: Choose Front Door Speakers</span>
+                <span>Select 1</span>
+              </div>
+              <div class="config-items-choice">
+                <div class="config-choice-card config-choice-speaker" data-id="kd-spk-carbon-65" onclick="updateConfigItem('speaker', 'kd-spk-carbon-65')">
+                  <img src="assets/images/component_speakers.jpg" alt="Carbon Component">
+                  <div class="config-choice-info">
+                    <h5>6.5" Carbon Fiber Component Pair</h5>
+                    <p>Rs. 19,500</p>
+                  </div>
+                </div>
+
+                <div class="config-choice-card config-choice-speaker" data-id="kd-spk-pro-coaxial-65" onclick="updateConfigItem('speaker', 'kd-spk-pro-coaxial-65')">
+                  <img src="assets/images/component_speakers.jpg" alt="Coaxial">
+                  <div class="config-choice-info">
+                    <h5>6.5" Studio Pro 3-Way Coaxial</h5>
+                    <p>Rs. 9,500</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Subwoofer / Bass Selection -->
+            <div class="config-category-block">
+              <div class="config-cat-title">
+                <span>Step 3: Choose Subwoofer Bass Solution</span>
+                <span>Select 1</span>
+              </div>
+              <div class="config-items-choice">
+                <div class="config-choice-card config-choice-subwoofer" data-id="kd-sub-underseat-10" onclick="updateConfigItem('subwoofer', 'kd-sub-underseat-10')">
+                  <img src="assets/images/subwoofer_underseat.jpg" alt="Underseat Sub">
+                  <div class="config-choice-info">
+                    <h5>BassMonster 10" Slim Underseat Sub</h5>
+                    <p>Rs. 24,500</p>
+                  </div>
+                </div>
+
+                <div class="config-choice-card config-choice-subwoofer" data-id="kd-amp-venom-4ch" onclick="updateConfigItem('subwoofer', 'kd-amp-venom-4ch')">
+                  <img src="assets/images/car_amplifier_4ch.jpg" alt="Amplifier">
+                  <div class="config-choice-info">
+                    <h5>Venom 4-Channel 1000W MOSFET Amp</h5>
+                    <p>Rs. 21,500</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 4: Installation Kit -->
+            <div class="config-category-block">
+              <div class="config-cat-title">
+                <span>Step 4: Fascia & Steering Integration</span>
+                <span>Included</span>
+              </div>
+              <div class="config-items-choice">
+                <div class="config-choice-card config-choice-accessory" data-id="kd-acc-fascia-canbus-kit" onclick="updateConfigItem('accessory', 'kd-acc-fascia-canbus-kit')">
+                  <img src="assets/images/fascia_frame_kit.jpg" alt="Fascia CANBus">
+                  <div class="config-choice-info">
+                    <h5>Dedicated OEM Frame + CANBus Kit</h5>
+                    <p>Rs. 4,500</p>
+                  </div>
+                </div>
+
+                <div class="config-choice-card config-choice-accessory" data-id="kd-acc-steering-buttons" onclick="updateConfigItem('accessory', 'kd-acc-steering-buttons')">
+                  <img src="assets/images/steering_buttons_kit.jpg" alt="Steering Buttons">
+                  <div class="config-choice-info">
+                    <h5>Wireless Steering Control Buttons</h5>
+                    <p>Rs. 5,500</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Configurator Live Summary Box -->
+          <div class="config-summary-card">
+            <h4>📦 Custom Bundle Summary</h4>
+            <ul id="config-selected-list" class="config-selected-list">
+              <!-- Rendered by JS -->
+            </ul>
+
+            <div class="config-pricing-calc">
+              <div class="calc-row">
+                <span>Components Subtotal:</span>
+                <span id="config-calc-subtotal" style="font-family: var(--font-mono); font-weight: 700;">Rs. 0</span>
+              </div>
+              <div class="calc-row discount">
+                <span>Bundle Savings:</span>
+                <span id="config-calc-discount">- Rs. 0</span>
+              </div>
+              <div class="calc-row">
+                <span>Nationwide Shipping:</span>
+                <span style="color: var(--whatsapp-green); font-weight: 700;">FREE (COD)</span>
+              </div>
+              <div class="calc-row total">
+                <span>Bundle Total:</span>
+                <span id="config-calc-total" class="price-tag">Rs. 0</span>
+              </div>
+            </div>
+
+            <button class="btn-bundle-order" onclick="addBundleToCart()">
+              <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+              Add Full Package to Cart
+            </button>
+            <p style="font-size: 0.76rem; color: var(--text-dim); text-align: center; margin-top: 10px;">
+              Includes 1 Year Replacement Warranty & Direct Grip Harness.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Product Catalog & Dynamic Filter Grid -->
+  <section id="catalog-section" class="section-catalog">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-badge">🔥 Premium Catalog</span>
+        <h2>Explore Automotive Tech & Sound</h2>
+        <p>QLED Android screens, 360° bird-eye cameras, crystal component speakers, and dedicated fascia frames.</p>
+      </div>
+
+      <!-- Filter Controls Bar -->
+      <div class="catalog-controls">
+        <div class="category-tabs">
+          <button class="cat-tab-btn active" onclick="filterCategory('all', this)">All Products</button>
+          <button class="cat-tab-btn" onclick="filterCategory('android_panels', this)">Android Panels</button>
+          <button class="cat-tab-btn" onclick="filterCategory('cameras', this)">360° & Reverse Cams</button>
+          <button class="cat-tab-btn" onclick="filterCategory('speakers', this)">Speakers & Tweeters</button>
+          <button class="cat-tab-btn" onclick="filterCategory('subwoofers', this)">Subwoofers</button>
+          <button class="cat-tab-btn" onclick="filterCategory('amplifiers', this)">Amplifiers & DSP</button>
+          <button class="cat-tab-btn" onclick="filterCategory('accessories', this)">Steering & Frames</button>
+        </div>
+
+        <div class="catalog-sort-filter">
+          <label style="font-size: 0.82rem; color: var(--text-muted);">Sort By:</label>
+          <select class="sort-select" onchange="sortProducts(this.value)">
+            <option value="featured">Featured / Best Seller</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+            <option value="rating">Top Customer Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="products-grid" class="products-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Verified Customer Reviews Gallery -->
+  <section id="reviews-section" class="section-reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-badge">⭐ Customer Feedback</span>
+        <h2>What Pakistani Car Enthusiasts Say</h2>
+        <p>Verified reviews from real drivers in Lahore, Karachi, Islamabad, Faisalabad and across Pakistan.</p>
+      </div>
+
+      <div id="customer-reviews-grid" class="reviews-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Technical FAQ Section -->
+  <section class="section-faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="sub-badge">💡 Frequently Asked Questions</span>
+        <h2>Got Questions? We Have Answers.</h2>
+        <p>Everything you need to know about compatibility, warranty, and nationwide delivery.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item active">
+          <button class="faq-question">
+            <span>Does installing an Android panel void my new car's factory warranty?</span>
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            <strong>No, absolutely not!</strong> All Khurram Car Deck multimedia panels include vehicle-specific plug-and-play OEM wire grip connectors and CANBus decoders. We never cut or splice your car's original factory wiring harness, ensuring your manufacturer electrical warranty remains 100% intact.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the 360° 3D Bird-Eye Camera system work?</span>
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            The kit comes with 4 high-resolution Sony Starvis AHD cameras (Front grille, Rear boot, and Left/Right side mirror under-housings). An intelligent processor stitches all four feeds in real-time into a 3D bird's-eye view, with dynamic steering wheel trajectory guidelines and 4-way dashcam security recording.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is the difference between TS18 and Unisoc 7862 chipsets?</span>
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            Both are powerful Octa-Core processors. The <strong>TS18 (4GB+64GB)</strong> offers fast multitasking, 48-Band DSP, and wireless Apple CarPlay at an amazing price. The <strong>7862 (8GB+128GB)</strong> is the top flagship in Pakistan, featuring 2000x1200 Quantum QLED resolution, integrated active cooling fan, built-in optical audio output, and dedicated hardware 360 camera processing.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does delivery and Cash on Delivery (COD) work?</span>
+            <svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            We deliver via Leopards, Trax, and TCS Express to all cities, towns, and tehsils across Pakistan within 24 to 48 hours. You only pay cash when the parcel arrives at your doorstep. We also offer an extra 4% discount if you pay in advance via Direct Bank Transfer, JazzCash, or EasyPaisa.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand-logo" style="margin-bottom: 16px;">
+            <div class="logo-symbol" style="width: 36px; height: 36px;">
+              <svg viewBox="0 0 24 24" style="width: 20px; height: 20px;"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+            </div>
+            <div class="logo-text">
+              <h1 style="font-size: 1.1rem;">Khurram Car Deck</h1>
+              <span>khurramcardeck.pk</span>
+            </div>
+          </div>
+          <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 16px;">
+            Pakistan's premier destination for custom car cockpits, Android multimedia panels, audiophile sound systems, and 360° bird-eye cameras.
+          </p>
+          <div style="display: flex; gap: 10px;">
+            <a href="https://www.tiktok.com/@cardecksolutions" target="_blank" class="tiktok-pill">TikTok: @cardecksolutions</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product Categories</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog-section" onclick="filterCategory('android_panels')">Android QLED Panels</a></li>
+            <li><a href="#catalog-section" onclick="filterCategory('cameras')">360° 3D Camera Kits</a></li>
+            <li><a href="#catalog-section" onclick="filterCategory('speakers')">Component Speakers</a></li>
+            <li><a href="#catalog-section" onclick="filterCategory('subwoofers')">Under-Seat Subwoofers</a></li>
+            <li><a href="#catalog-section" onclick="filterCategory('accessories')">Steering Buttons & Frames</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Supported Cars</h4>
+          <ul class="footer-links">
+            <li><a href="#catalog-section">Toyota Corolla & Fortuner</a></li>
+            <li><a href="#catalog-section">Honda Civic & City</a></li>
+            <li><a href="#catalog-section">Suzuki Alto, Cultus & Swift</a></li>
+            <li><a href="#catalog-section">Kia Sportage & Picanto</a></li>
+            <li><a href="#catalog-section">Hyundai Tucson & Elantra</a></li>
+            <li><a href="#catalog-section">Changan Alsvin & Oshan</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Support & Orders</h4>
+          <p style="font-size: 0.85rem; margin-bottom: 12px;">Have custom audio requirements or need technician recommendation in your city?</p>
+          <p style="font-size: 0.88rem; color: #fff; margin-bottom: 6px;">📞 <strong>Phone:</strong> 0300-1234567</p>
+          <p style="font-size: 0.88rem; color: #fff; margin-bottom: 12px;">💬 <strong>WhatsApp:</strong> +92 300 1234567</p>
+          <a href="https://wa.me/923001234567?text=Assalam%20o%20Alaikum%20Khurram%20Car%20Deck!%20Need%20help%20with%20car%20multimedia." target="_blank" class="btn-whatsapp-cart-order" style="text-decoration: none;">
+            Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Khurram Car Deck (khurramcardeck.pk). All Rights Reserved. Built for Car Enthusiasts.</span>
+        <span>Nationwide Express COD: Karachi • Lahore • Islamabad • Rawalpindi • Faisalabad • Multan • Peshawar</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 11. Side-by-Side Product Comparison Bar -->
+  <div id="compare-drawer-bar" class="compare-drawer-bar">
+    <div class="container compare-bar-content">
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <span style="font-size: 0.85rem; font-weight: 700; color: var(--cyber-cyan); text-transform: uppercase;">Compare Upgrades:</span>
+        <div id="compare-bar-items" class="compare-items-row">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+      <div class="compare-actions">
+        <button class="btn-reset-fitment" onclick="clearCompare()">Clear All</button>
+        <button class="btn-launch-compare" onclick="openComparisonModal()">Compare Side-by-Side →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12. Modals & Drawers -->
+
+  <!-- A. Product Quick View Modal -->
+  <div id="quickview-modal-backdrop" class="modal-backdrop">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="closeQuickView()">✕</button>
+      <div class="quick-view-grid">
+        <div class="quick-view-gallery">
+          <div class="quick-view-main-img">
+            <img id="qv-product-img" src="" alt="Product">
+          </div>
+          <div style="background: rgba(0, 240, 255, 0.08); border: 1px solid rgba(0, 240, 255, 0.2); padding: 12px; border-radius: var(--radius-md); font-size: 0.8rem; color: var(--cyber-cyan);">
+            🛡️ 1 Year Official Khurram Car Deck Replacement Warranty with Zero-Hassle Support.
+          </div>
+        </div>
+
+        <div class="quick-view-details">
+          <h3 id="qv-product-title">Product Title</h3>
+          <div id="qv-product-price" class="quick-view-price">Rs. 0</div>
+          <p id="qv-product-desc" style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;"></p>
+
+          <h5 style="color: #fff; font-size: 0.9rem; margin-bottom: 8px;">Key Features:</h5>
+          <ul id="qv-features-list" style="list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 0.84rem; color: var(--text-muted); margin-bottom: 16px;"></ul>
+
+          <h5 style="color: #fff; font-size: 0.9rem; margin-bottom: 8px;">Technical Specifications:</h5>
+          <table class="quick-view-specs-table">
+            <tbody id="qv-specs-table"></tbody>
+          </table>
+
+          <div class="modal-action-row">
+            <button id="qv-btn-addcart" class="btn-primary" style="flex: 1;">Add to Cart</button>
+            <a id="qv-btn-whatsapp" href="#" target="_blank" class="btn-whatsapp-modal">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+              WhatsApp Inquiry
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- B. TikTok Reel Detail Modal -->
+  <div id="reel-modal-backdrop" class="modal-backdrop">
+    <div class="modal-card" style="max-width: 580px; padding: 26px;">
+      <button class="modal-close-btn" onclick="closeReelModal()">✕</button>
+      <div class="badge-pulse" style="margin-bottom: 12px;"><span class="pulse-dot"></span> TikTok Reel Feature</div>
+      <h3 id="reel-modal-title" style="font-family: var(--font-heading); font-size: 1.4rem; color: #fff; margin-bottom: 8px;">Reel Title</h3>
+      <div id="reel-modal-car" style="color: var(--cyber-cyan); font-family: var(--font-mono); font-weight: 700; font-size: 0.88rem; margin-bottom: 12px;"></div>
+      <p id="reel-modal-desc" style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.6; margin-bottom: 16px;"></p>
+      
+      <div style="background: var(--bg-surface-2); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 14px; margin-bottom: 20px;">
+        <h5 id="reel-modal-product-tag" style="color: #fff; font-size: 0.9rem; margin-bottom: 6px;"></h5>
+        <span style="font-size: 0.8rem; color: var(--whatsapp-green);">✓ Available in stock with nationwide COD</span>
+      </div>
+
+      <div style="display: flex; gap: 12px;">
+        <button class="btn-primary" onclick="closeReelModal(); document.getElementById('catalog-section').scrollIntoView({behavior:'smooth'});" style="flex: 1;">
+          Browse Catalog Upgrades
+        </button>
+        <a href="https://www.tiktok.com/@cardecksolutions" target="_blank" class="tiktok-pill" style="display: flex; align-items: center; justify-content: center; padding: 12px 18px;">
+          Open TikTok Account
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- C. Full Screen Side-by-Side Comparison Modal -->
+  <div id="comparison-modal-backdrop" class="modal-backdrop">
+    <div class="modal-card comparison-modal-card">
+      <button class="modal-close-btn" onclick="closeComparisonModal()">✕</button>
+      <h3 style="font-family: var(--font-heading); font-size: 1.6rem; color: #fff; margin-bottom: 4px;">Side-by-Side Specification Matrix</h3>
+      <p style="color: var(--text-muted); font-size: 0.88rem;">Compare processors, screens, DSP channels, and warranties to choose the ideal upgrade.</p>
+      
+      <div id="comparison-table-content" class="comparison-table-wrap">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- D. Sliding Shopping Cart Drawer -->
+  <div id="cart-drawer-backdrop" class="cart-drawer-backdrop" onclick="closeCartDrawer()"></div>
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h3>Your Shopping Cart</h3>
+      <button class="modal-close-btn" style="position: static;" onclick="closeCartDrawer()">✕</button>
+    </div>
+
+    <div class="cart-shipping-notice">
+      <svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+      <span>Free COD Delivery across Pakistan on orders above Rs. 5,000</span>
+    </div>
+
+    <div id="cart-items-container" class="cart-items-container">
+      <!-- Rendered by JS -->
+    </div>
+
+    <div class="cart-drawer-footer">
+      <div class="cart-totals-list">
+        <div class="calc-row">
+          <span>Subtotal:</span>
+          <span id="cart-drawer-subtotal" style="font-family: var(--font-mono); font-weight: 700; color: #fff;">Rs. 0</span>
+        </div>
+        <div class="calc-row">
+          <span>Nationwide Courier (TCS / Trax):</span>
+          <span style="color: var(--whatsapp-green); font-weight: 700;">FREE</span>
+        </div>
+        <div class="calc-row total">
+          <span>Estimated Total:</span>
+          <span id="cart-drawer-total" style="font-family: var(--font-mono); color: var(--cyber-cyan); font-weight: 800;">Rs. 0</span>
+        </div>
+      </div>
+
+      <button class="btn-checkout-direct" onclick="openCheckoutModal()">
+        Proceed to Checkout (COD / Bank Transfer)
+      </button>
+
+      <a id="cart-whatsapp-order-btn" href="#" target="_blank" class="btn-whatsapp-cart-order">
+        <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+        1-Click WhatsApp Quick Order
+      </a>
+    </div>
+  </div>
+
+  <!-- E. COD & Bank Transfer Checkout Modal -->
+  <div id="checkout-modal-backdrop" class="modal-backdrop">
+    <div class="modal-card checkout-modal-card">
+      <button class="modal-close-btn" onclick="closeCheckoutModal()">✕</button>
+      <div class="badge-pulse" style="margin-bottom: 8px;"><span class="pulse-dot"></span> Secure Dispatch Form</div>
+      <h3>Complete Your Order</h3>
+      <p style="color: var(--text-muted); font-size: 0.85rem;">Enter your delivery address for rapid dispatch across Pakistan.</p>
+
+      <form id="checkout-form" onsubmit="submitOrder(event)">
+        <div class="checkout-grid-form">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="checkout-name" class="search-input" placeholder="e.g. Usman Malik" required>
+          </div>
+          <div class="form-group">
+            <label>Phone / WhatsApp Number *</label>
+            <input type="tel" id="checkout-phone" class="search-input" placeholder="e.g. 03001234567" required>
+          </div>
+        </div>
+
+        <div class="checkout-grid-form">
+          <div class="form-group">
+            <label>Delivery City *</label>
+            <select id="checkout-city" class="custom-select" required>
+              <option value="">Select Delivery City</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Complete Street Address / House No. *</label>
+            <input type="text" id="checkout-address" class="search-input" placeholder="e.g. House 42, St 5, DHA Phase 6" required>
+          </div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <label style="font-size: 0.85rem; font-weight: 700; color: #fff;">Select Payment Method:</label>
+          <div class="payment-method-selector">
+            <div id="pay-card-cod" class="payment-option-card active" onclick="selectPaymentMethod('cod')">
+              <h5>💵 Cash on Delivery (COD)</h5>
+              <p>Pay cash when the parcel arrives at your doorstep.</p>
+            </div>
+            <div id="pay-card-bank_transfer" class="payment-option-card" onclick="selectPaymentMethod('bank_transfer')">
+              <h5>💳 Bank Transfer / JazzCash</h5>
+              <p style="color: var(--whatsapp-green); font-weight: 700;">Save 4% Extra Instant Discount!</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="background: var(--bg-surface-2); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 16px; margin-bottom: 20px;">
+          <div class="calc-row">
+            <span>Order Subtotal:</span>
+            <span id="checkout-summary-subtotal" style="font-family: var(--font-mono); color: #fff; font-weight: 700;">Rs. 0</span>
+          </div>
+          <div class="calc-row discount">
+            <span>Online Payment Discount:</span>
+            <span id="checkout-summary-discount">Rs. 0</span>
+          </div>
+          <div class="calc-row">
+            <span>Shipping:</span>
+            <span style="color: var(--whatsapp-green); font-weight: 700;">FREE (Nationwide)</span>
+          </div>
+          <div class="calc-row total">
+            <span>Payable Amount:</span>
+            <span id="checkout-summary-total" style="font-family: var(--font-mono); color: var(--cyber-cyan); font-weight: 800;">Rs. 0</span>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-primary">
+          Confirm Order & Generate WhatsApp Slip 🚀
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 13. Floating WhatsApp Direct Chat Widget -->
+  <div class="floating-whatsapp-widget">
+    <div class="whatsapp-tooltip">
+      Online • Khurram Audio Specialist
+    </div>
+    <a href="https://wa.me/923001234567?text=Assalam%20o%20Alaikum%20Khurram%20Car%20Deck!%20I%20am%20visiting%20your%20website%20and%20want%20to%20consult%20about%20a%20setup." target="_blank" class="whatsapp-float-btn" title="Chat on WhatsApp">
+      <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
